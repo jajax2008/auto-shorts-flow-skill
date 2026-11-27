@@ -1,0 +1,12 @@
+# auto-shorts-flow-skill - Python dependencies (Python 3.10+)
+#
+# Local voice cloning (VoiceStudio) is called over HTTP, so no API SDKs are needed.
+
+# HTTP calls to the local VoiceStudio server (port 3900) and local downloads
+requests>=2.31.0
+
+# Local word-level transcription (no cloud API). Downloads CTranslate2 models on first use.
+faster-whisper>=1.0.0
+
+# Image verification in verify_assets.py (exists / non-corrupted / 9:16)
+Pillow>=10.0.0
